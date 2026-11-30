@@ -164,15 +164,6 @@ footer [class*="text-champ"]{color:#DBEAFE!important}footer .text-white{color:#f
 // รูปไม่โหลด -> แสดงภาพสำรองแทนรูปแตก
 document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){this.onerror=null;this.src='https://placehold.co/800x600/EFE9DF/8C6B45?text=Image';});});
 </script>
-<!-- ===== WELCOME POP-UP ===== -->
-<div id="welcome" class="hidden fixed inset-0 z-[70] items-center justify-center p-4 bg-ink/60">
- <div class="bg-[#FFE27A] rounded-3xl p-8 max-w-sm text-center relative">
-  <button id="wx" aria-label="ปิด">&times;</button>
-  <div class="text-6xl mb-2">👋</div><h3 class="text-3xl text-ink mb-2">สวัสดีค่ะ!</h3>
-  <p class="text-ink mb-6">ยินดีต้อนรับสู่ Portfolio ของธนภูมิ ลองดูผลงานและกิจกรรมได้เลยนะ</p>
-  <a href="projects.html" class="inline-block bg-gold px-8 py-3.5 rounded-full">ดูผลงานเลย →</a>
- </div>
-</div>
 <script>
 var w=document.getElementById('welcome'),seen=false;
 try{seen=sessionStorage.getItem('w')==='1';}catch(e){}
