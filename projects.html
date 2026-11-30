@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ผลงาน | ธนภูมิ จันทร์ศิริ Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{gold:'#C6A66B',bronze:'#8C6B45',ivory:'#FAF8F3',beige:'#EFE9DF',ink:'#252525',gray:'#77716A',champ:'#D8C8AC',line:'#E5DED2'},fontFamily:{serif:['Itim','sans-serif'],sans:['Itim','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Itim&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+h1,h2,h3{font-weight:400;letter-spacing:0}body{font-family:Itim,sans-serif;letter-spacing:.01em}
+body{-webkit-font-smoothing:antialiased}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.zoom img,.card img,.lb{transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.zoom:hover img,.card:hover img{transform:scale(1.07)}
+.lb:hover{transform:scale(1.03)}
+.card,.zoom{transition:box-shadow .5s,translate .5s}
+.card:hover,.zoom:hover{box-shadow:0 30px 60px -25px rgba(140,107,69,.35);translate:0 -6px}
+a[class*="bg-gold"],button[class*="bg-gold"]{box-shadow:0 10px 30px -12px rgba(198,166,107,.8)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:#C6A66B;z-index:60}
+header{transition:padding .3s,box-shadow .3s}header.scrolled{box-shadow:0 10px 30px -20px rgba(37,37,37,.3)}
+::selection{background:#C6A66B;color:#fff}
+</style>
+<style id="saas">
+/* ===== MODERN SaaS-LANDING THEME ===== */
+html{font-size:18px}
+body{background:#F5F8FF radial-gradient(700px 420px at 8% -4%,#DCE8FF,transparent),radial-gradient(600px 420px at 98% 6%,#DBEAFE,transparent) no-repeat;color:#44506b;line-height:1.8;overflow-x:clip}
+.text-gray{color:#44506b!important}.text-ink{color:#1E3A8A!important}.text-gold,.text-bronze{color:#2563EB!important}
+h1,h2,h3{font-weight:400;line-height:1.35!important;color:#1E3A8A}h3{font-size:1.45rem}
+.text-xs{font-size:.85rem!important}.text-sm{font-size:1rem!important}
+main p,main li{max-width:68ch}main .grid p,main li{max-width:none}
+header{position:sticky;top:12px;margin:12px auto 0;max-width:1100px;width:calc(100% - 24px);border-radius:999px;background:rgba(255,255,255,.85)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #DDE6F7!important;box-shadow:0 14px 34px -18px rgba(30,70,180,.4)}
+header nav{padding:.55rem 1.3rem!important}header nav>a:first-child{font-size:1.6rem}
+header nav div a{padding:.3rem 1rem!important;border-radius:999px;border:0!important;transition:.2s}
+header nav div a:hover{background:#EAF1FF}
+header nav div a.border-gold{background:#2563EB;color:#fff!important}
+.border-line{border-color:#DDE6F7!important}.bg-line{background:#DDE6F7!important}.bg-ivory{background:#fff}
+p[class*="tracking-[0.3em]"]{display:inline-block;background:#EAF1FF;border-radius:999px;padding:.1rem 1rem;letter-spacing:.2em}
+div.h-px{display:none}
+main h2{font-size:2.6rem!important}
+.hl{background:linear-gradient(90deg,#2563EB,#38BDF8);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+a.bg-gold,button.bg-gold{background:#2563EB!important;color:#fff!important;border-radius:999px;box-shadow:0 14px 28px -12px rgba(37,99,235,.8);transition:.2s}
+a.bg-gold:hover,button.bg-gold:hover{background:#1D4ED8!important;translate:0 -3px}
+a.border-ink{background:#fff;color:#1E3A8A!important;border:1px solid #CBD8F2!important;transition:.2s}
+a.border-ink:hover{border-color:#2563EB!important;color:#2563EB!important;translate:0 -3px}
+.f{background:#fff;color:#1E3A8A!important;border:1px solid #CBD8F2!important;transition:.2s}
+.f:hover{border-color:#2563EB!important}.f.bg-ink{background:#2563EB!important;color:#fff!important;border-color:#2563EB!important}
+.card,a.zoom,div.bg-beige.border,form.bg-beige{background:#fff!important;border:1px solid #DDE6F7!important;border-radius:28px!important;box-shadow:0 22px 44px -30px rgba(20,50,140,.4)}
+.card:hover,a.zoom:hover{translate:0 -8px;box-shadow:0 34px 60px -28px rgba(20,50,140,.5)}
+.card p.text-gold,a.zoom p.text-gold{display:inline-block;align-self:flex-start;background:#EAF1FF;border-radius:999px;padding:0 .9em;font-size:.85rem}
+.card h3,a.zoom h3{font-size:1.5rem}
+div.bg-beige.p-6:nth-child(4n+1){background:#EAF1FF!important}div.bg-beige.p-6:nth-child(4n+2){background:#E0F2FE!important}div.bg-beige.p-6:nth-child(4n+3){background:#E3F6FF!important}div.bg-beige.p-6:nth-child(4n+4){background:#E9F0FF!important}
+section.bg-beige{background:#EAF1FF!important}
+p.font-serif.text-5xl{color:#2563EB}
+.border-champ{border:0!important;background:linear-gradient(135deg,#A9C4FF,#BAE6FD)}
+main img.relative{box-shadow:0 30px 60px -30px rgba(20,50,140,.6)}
+.lb{border-radius:24px;box-shadow:0 18px 36px -24px rgba(20,50,140,.5)}
+blockquote{background:#fff;border-left:4px solid #2563EB!important;border-radius:0 22px 22px 0;padding:1.2rem 1.6rem!important}
+input,textarea{background:#fff!important;border:1px solid #CBD8F2!important;border-radius:16px!important}
+input:focus,textarea:focus{border-color:#2563EB!important;box-shadow:0 0 0 4px #DCE8FF;outline:0}
+footer{background:#2563EB;border-radius:40px 40px 0 0}footer .text-gold,footer .hover\:text-gold:hover{color:#A9C4FF!important}
+#modal>div,#welcome>div{background:#fff!important;border-radius:32px!important;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+#modal.flex>div,#lightbox.flex img,#welcome.flex>div{animation:pop .5s cubic-bezier(.34,1.56,.64,1)}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+#close,#wx{background:#fff;border-radius:999px;width:2.4rem;height:2.4rem;line-height:2.1rem;box-shadow:0 6px 16px rgba(0,0,0,.2);top:.9rem!important;right:.9rem!important;font-size:1.4rem;color:#1E3A8A;position:absolute}
+#lightbox img{border-radius:20px}#m-desc{font-size:1.15rem;line-height:1.9;color:#33405c}
+.url-pill{display:inline-flex;align-items:center;background:#fff;border:1px solid #CBD8F2;border-radius:999px;padding:.35rem .4rem .35rem 1.3rem;margin-bottom:1.6rem;box-shadow:0 12px 28px -16px rgba(20,50,140,.5)}
+.url-pill b{color:#2563EB;font-weight:400;margin-right:.8rem}.url-pill a{background:#2563EB;color:#fff;border-radius:999px;padding:.3rem 1.3rem}
+.fc{position:absolute;z-index:5;display:flex;gap:.6rem;align-items:center;background:#fff;border-radius:20px;padding:.7rem 1.1rem;box-shadow:0 20px 40px -16px rgba(20,50,140,.5);line-height:1.35;color:#1E3A8A;animation:flt 5s ease-in-out infinite}
+.fc small{color:#64748b}.fc .ic{font-size:1.7rem}.fc1{top:2rem;left:-2.5rem}.fc2{bottom:2.5rem;right:-1.5rem;flex-direction:column;align-items:stretch;min-width:11rem;animation-delay:-2s}.fc3{bottom:-1rem;left:1rem;animation-delay:-3.5s}
+.bar{height:8px;border-radius:9px;background:#EAF1FF;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2563EB,#38BDF8);border-radius:9px}
+@keyframes flt{50%{transform:translateY(-10px)}}
+@media(max-width:768px){.fc1{left:.5rem}.fc2{right:.5rem}.fc3{display:none}}
+.rw{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.row{display:flex;gap:1rem;width:max-content;margin-bottom:1rem;animation:mqr 45s linear infinite}.row.rev{animation-direction:reverse}.row:hover{animation-play-state:paused}
+@keyframes mqr{to{transform:translateX(-50%)}}
+.row img{width:16rem;height:11rem;object-fit:cover;border-radius:24px;flex:none}
+.tile{background:#fff;border:1px solid #DDE6F7;border-radius:28px;padding:1.8rem;box-shadow:0 22px 44px -32px rgba(20,50,140,.4);transition:.3s}.tile:hover{translate:0 -6px}
+.tile .ic{width:3.4rem;height:3.4rem;display:grid;place-items:center;border-radius:18px;font-size:1.7rem;margin-bottom:1rem;background:#EAF1FF}
+.tile:nth-child(3n+2) .ic{background:#E0F2FE}.tile:nth-child(3n+3) .ic{background:#E3F6FF}
+.cta{background:linear-gradient(135deg,#2563EB,#3B82F6);border-radius:40px;padding:3.5rem 1.5rem;text-align:center}
+.cta h2{color:#fff!important}.cta p{color:#DBEAFE!important;margin-inline:auto}.cta .url-pill{margin:1.5rem 0 0}
+details{background:#fff;border:1px solid #DDE6F7;border-radius:22px;padding:1.1rem 1.5rem;margin-bottom:.8rem}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;color:#1E3A8A}summary::-webkit-details-marker{display:none}
+summary::after{content:'+';color:#2563EB;font-size:1.5rem;line-height:1}details[open] summary::after{content:'−'}details p{margin-top:.7rem}
+.fab{position:fixed;right:1rem;bottom:1rem;z-index:45;background:#2563EB;color:#fff;border-radius:999px;padding:.7rem 1.3rem;box-shadow:0 16px 30px -10px rgba(37,99,235,.8);animation:bnc 2s ease-in-out infinite}
+@keyframes bnc{50%{transform:translateY(-8px)}}
+@media(max-width:640px){html{font-size:17px}main h2{font-size:2rem!important}}
+footer [class*="text-champ"]{color:#DBEAFE!important}footer .text-white{color:#fff}
+#modal,#welcome{background:rgba(30,64,175,.45)!important}#lightbox{background:rgba(23,50,130,.9)!important}
+</style>
+</head>
+<body class="bg-ivory text-gray font-sans">
+<!-- ===== NAVBAR ===== -->
+<header class="sticky top-0 z-40 bg-ivory/75 backdrop-blur-xl border-b border-line">
+ <nav class="max-w-6xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+  <a href="index.html" class="font-serif text-xl text-ink tracking-wide">Thanaphum C.<span class="text-gold">.</span></a>
+  <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+   <a href="index.html" class="text-ink hover:text-bronze border-b-2 border-transparent pb-1 transition">หน้าแรก</a> <a href="about.html" class="text-ink hover:text-bronze border-b-2 border-transparent pb-1 transition">ประวัติส่วนตัว</a> <a href="projects.html" class="text-bronze border-b-2 border-gold pb-1 transition">ผลงาน</a> <a href="activities.html" class="text-ink hover:text-bronze border-b-2 border-transparent pb-1 transition">กิจกรรม &amp; เกียรติบัตร</a> <a href="contact.html" class="text-ink hover:text-bronze border-b-2 border-transparent pb-1 transition">ติดต่อ</a>
+  </div>
+ </nav>
+</header>
+<main class="max-w-6xl mx-auto px-6 py-16">
+ <div class="mb-10"><p class="text-gold text-xs tracking-[0.3em] uppercase mb-2">Projects</p><h2 class="font-serif text-4xl md:text-5xl text-ink">ผลงานและโครงงาน</h2><div class="w-12 h-px bg-gold mt-4"></div></div>
+ <div class="flex flex-wrap gap-3 mb-10" id="filters">
+  <button data-f="all" class="f bg-ink text-white px-6 py-2.5 text-sm rounded-full">ทั้งหมด</button>
+  <button data-f="academic" class="f border border-line text-ink px-6 py-2.5 text-sm rounded-full hover:border-gold">วิชาการ</button>
+  <button data-f="creative" class="f border border-line text-ink px-6 py-2.5 text-sm rounded-full hover:border-gold">กิจกรรม/สร้างสรรค์</button>
+ </div>
+ <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8" id="grid">
+  <article class="card bg-beige border border-line flex flex-col rounded-3xl overflow-hidden" data-cat="academic" data-title="แอปพลิเคชันคัดแยกขยะอัจฉริยะ" data-desc="แอปมือถือที่ใช้ AI จำแนกประเภทขยะจากภาพถ่าย พัฒนาด้วย Python และ TensorFlow Lite ความแม่นยำ 92% ทดลองใช้จริงในโรงเรียนกว่า 300 คน และได้รับรางวัลชนะเลิศการประกวดนวัตกรรมระดับจังหวัด" data-img="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1400&q=80">
+   <!-- เปลี่ยนเป็นรูปปกผลงาน "แอปพลิเคชันคัดแยกขยะอัจฉริยะ": images/project-1.jpg (รูปเดียวกันใช้ใน Modal ด้วย) -->
+   <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="แอปพลิเคชันคัดแยกขยะอัจฉริยะ" class="w-full aspect-video object-cover">
+   <div class="p-6 flex flex-col flex-1"><p class="text-gold text-xs tracking-widest mb-2">วิชาการ</p>
+    <h3 class="font-serif text-xl text-ink mb-4 flex-1">แอปพลิเคชันคัดแยกขยะอัจฉริยะ</h3>
+    <button class="open self-start text-sm text-bronze border-b border-gold hover:text-ink transition">ดูรายละเอียด →</button></div>
+  </article>
+  <article class="card bg-beige border border-line flex flex-col rounded-3xl overflow-hidden" data-cat="academic" data-title="ฟิล์มเคลือบผลไม้จากธรรมชาติ" data-desc="โครงงานวิทยาศาสตร์ศึกษาการยืดอายุผลไม้ด้วยฟิล์มจากสารสกัดธรรมชาติ ออกแบบการทดลอง 3 ชุด เก็บข้อมูล 30 วัน พบว่ายืดอายุได้เพิ่มขึ้น 40% นำเสนอในงานวิทยาศาสตร์ระดับภาค" data-img="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1400&q=80">
+   <!-- เปลี่ยนเป็นรูปปกผลงาน "ฟิล์มเคลือบผลไม้จากธรรมชาติ": images/project-2.jpg (รูปเดียวกันใช้ใน Modal ด้วย) -->
+   <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80" alt="ฟิล์มเคลือบผลไม้จากธรรมชาติ" class="w-full aspect-video object-cover">
+   <div class="p-6 flex flex-col flex-1"><p class="text-gold text-xs tracking-widest mb-2">วิชาการ</p>
+    <h3 class="font-serif text-xl text-ink mb-4 flex-1">ฟิล์มเคลือบผลไม้จากธรรมชาติ</h3>
+    <button class="open self-start text-sm text-bronze border-b border-gold hover:text-ink transition">ดูรายละเอียด →</button></div>
+  </article>
+  <article class="card bg-beige border border-line flex flex-col rounded-3xl overflow-hidden" data-cat="creative" data-title="โครงการจิตอาสาสอนโค้ดดิ้งน้อง" data-desc="ริเริ่มและเป็นหัวหน้าโครงการสอนการเขียนโปรแกรมเบื้องต้นให้นักเรียนประถม 60 คน ออกแบบหลักสูตร 8 สัปดาห์ และประสานงานทีมอาสาสมัคร 12 คน" data-img="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1400&q=80">
+   <!-- เปลี่ยนเป็นรูปปกผลงาน "โครงการจิตอาสาสอนโค้ดดิ้งน้อง": images/project-3.jpg (รูปเดียวกันใช้ใน Modal ด้วย) -->
+   <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="โครงการจิตอาสาสอนโค้ดดิ้งน้อง" class="w-full aspect-video object-cover">
+   <div class="p-6 flex flex-col flex-1"><p class="text-gold text-xs tracking-widest mb-2">กิจกรรม/สร้างสรรค์</p>
+    <h3 class="font-serif text-xl text-ink mb-4 flex-1">โครงการจิตอาสาสอนโค้ดดิ้งน้อง</h3>
+    <button class="open self-start text-sm text-bronze border-b border-gold hover:text-ink transition">ดูรายละเอียด →</button></div>
+  </article>
+  <article class="card bg-beige border border-line flex flex-col rounded-3xl overflow-hidden" data-cat="creative" data-title="นิทรรศการศิลปะดิจิทัลของโรงเรียน" data-desc="ออกแบบและจัดแสดงงานศิลปะดิจิทัลเชิงโต้ตอบ ผสมผสานโค้ดและภาพวาด ร่วมกับเพื่อน 5 คน มีผู้เข้าชมกว่า 500 คนตลอดสัปดาห์งานโรงเรียน" data-img="https://images.unsplash.com/photo-1579547945413-497e1b99dac0?auto=format&fit=crop&w=1400&q=80">
+   <!-- เปลี่ยนเป็นรูปปกผลงาน "นิทรรศการศิลปะดิจิทัลของโรงเรียน": images/project-4.jpg (รูปเดียวกันใช้ใน Modal ด้วย) -->
+   <img src="https://images.unsplash.com/photo-1579547945413-497e1b99dac0?auto=format&fit=crop&w=800&q=80" alt="นิทรรศการศิลปะดิจิทัลของโรงเรียน" class="w-full aspect-video object-cover">
+   <div class="p-6 flex flex-col flex-1"><p class="text-gold text-xs tracking-widest mb-2">กิจกรรม/สร้างสรรค์</p>
+    <h3 class="font-serif text-xl text-ink mb-4 flex-1">นิทรรศการศิลปะดิจิทัลของโรงเรียน</h3>
+    <button class="open self-start text-sm text-bronze border-b border-gold hover:text-ink transition">ดูรายละเอียด →</button></div>
+  </article>
+  <article class="card bg-beige border border-line flex flex-col rounded-3xl overflow-hidden" data-cat="academic" data-title="Dashboard วิเคราะห์ข้อมูล PM2.5" data-desc="วิเคราะห์ข้อมูลคุณภาพอากาศในกรุงเทพฯ ย้อนหลัง 3 ปี สร้าง Dashboard แสดงแนวโน้มและพื้นที่เสี่ยง ด้วย Python, Pandas และ Chart.js" data-img="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80">
+   <!-- เปลี่ยนเป็นรูปปกผลงาน "Dashboard วิเคราะห์ข้อมูล PM2.5": images/project-5.jpg (รูปเดียวกันใช้ใน Modal ด้วย) -->
+   <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Dashboard วิเคราะห์ข้อมูล PM2.5" class="w-full aspect-video object-cover">
+   <div class="p-6 flex flex-col flex-1"><p class="text-gold text-xs tracking-widest mb-2">วิชาการ</p>
+    <h3 class="font-serif text-xl text-ink mb-4 flex-1">Dashboard วิเคราะห์ข้อมูล PM2.5</h3>
+    <button class="open self-start text-sm text-bronze border-b border-gold hover:text-ink transition">ดูรายละเอียด →</button></div>
+  </article>
+  <article class="card bg-beige border border-line flex flex-col rounded-3xl overflow-hidden" data-cat="creative" data-title="ค่ายผู้นำเยาวชนด้านนวัตกรรม" data-desc="ผู้เข้าร่วมค่าย 5 วัน 4 คืน ทำงานเป็นทีมออกแบบต้นแบบโซลูชันแก้ปัญหาชุมชน และได้รับรางวัลทีมยอดเยี่ยมด้านการนำเสนอ" data-img="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?auto=format&fit=crop&w=1400&q=80">
+   <!-- เปลี่ยนเป็นรูปปกผลงาน "ค่ายผู้นำเยาวชนด้านนวัตกรรม": images/project-6.jpg (รูปเดียวกันใช้ใน Modal ด้วย) -->
+   <img src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?auto=format&fit=crop&w=800&q=80" alt="ค่ายผู้นำเยาวชนด้านนวัตกรรม" class="w-full aspect-video object-cover">
+   <div class="p-6 flex flex-col flex-1"><p class="text-gold text-xs tracking-widest mb-2">กิจกรรม/สร้างสรรค์</p>
+    <h3 class="font-serif text-xl text-ink mb-4 flex-1">ค่ายผู้นำเยาวชนด้านนวัตกรรม</h3>
+    <button class="open self-start text-sm text-bronze border-b border-gold hover:text-ink transition">ดูรายละเอียด →</button></div>
+  </article>
+ </div>
+</main>
+
+<!-- ===== MODAL ===== -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-ink/70 backdrop-blur-sm items-center justify-center p-4">
+ <div class="bg-ivory rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto relative">
+  <button id="close" class="absolute top-3 right-4 text-2xl text-ink hover:text-bronze z-10" aria-label="ปิด">&times;</button>
+  <!-- รูปใน Modal จะดึงจากรูปปกของการ์ดอัตโนมัติ (แก้ที่การ์ด) -->
+  <img id="m-img" src="" alt="" class="w-full aspect-video object-cover">
+  <div class="p-8"><h3 id="m-title" class="font-serif text-2xl text-ink mb-4"></h3><p id="m-desc" class="leading-relaxed mb-6"></p><a href="contact.html" class="inline-block bg-gold hover:bg-bronze text-white px-8 py-3.5 text-sm tracking-wide rounded-full transition">สอบถามเพิ่มเติม</a></div>
+ </div>
+</div>
+<script>
+var cards=document.querySelectorAll('.card'),btns=document.querySelectorAll('.f'),modal=document.getElementById('modal');
+btns.forEach(function(b){b.addEventListener('click',function(){
+ btns.forEach(function(x){x.className='f border border-line text-ink px-6 py-2.5 text-sm rounded-full hover:border-gold';});
+ b.className='f bg-ink text-white px-6 py-2.5 text-sm rounded-full';
+ cards.forEach(function(c){c.style.display=(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)?'flex':'none';});
+});});
+cards.forEach(function(c){c.querySelector('.open').addEventListener('click',function(){
+ document.getElementById('m-img').src=c.dataset.img;
+ document.getElementById('m-title').textContent=c.dataset.title;
+ document.getElementById('m-desc').textContent=c.dataset.desc;
+ modal.classList.remove('hidden');modal.classList.add('flex');
+});});
+function closeM(){modal.classList.add('hidden');modal.classList.remove('flex');}
+document.getElementById('close').addEventListener('click',closeM);
+modal.addEventListener('click',function(e){if(e.target===modal)closeM();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeM();});
+</script>
+<!-- ===== FOOTER ===== -->
+<footer class="bg-ink text-champ mt-24 rounded-t-[2.5rem]">
+ <div class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-3 gap-8 text-sm">
+  <div><p class="font-serif text-xl text-white mb-2">Thanaphum C.<span class="text-gold">.</span></p><p class="text-champ/80">Student Portfolio สำหรับยื่นสมัครเข้ามหาวิทยาลัย TCAS รอบ Portfolio</p></div>
+  <div class="flex flex-col gap-2"><a class="hover:text-gold" href="index.html">หน้าแรก</a><a class="hover:text-gold" href="about.html">ประวัติส่วนตัว</a><a class="hover:text-gold" href="projects.html">ผลงาน</a><a class="hover:text-gold" href="activities.html">กิจกรรม&amp;เกียรติบัตร</a><a class="hover:text-gold" href="contact.html">ติดต่อ</a></div>
+  <div><p>thanaphum.sample@email.com</p><p>081-234-5678</p><p>IG: @thanaphum.portfolio</p></div>
+ </div>
+ <p class="text-center text-xs text-champ/60 border-t border-white/10 py-4">&copy; 2026 ธนภูมิ จันทร์ศิริ. All rights reserved.</p>
+</footer>
+<script>
+// รูปไม่โหลด -> แสดงภาพสำรองแทนรูปแตก
+document.querySelectorAll('img').forEach(function(i){i.addEventListener('error',function(){this.onerror=null;this.src='https://placehold.co/800x600/EFE9DF/8C6B45?text=Image';});});
+</script>
+<div id="bar"></div>
+<script>
+// Modern effects: reveal-on-scroll, progress bar, counters
+(function(){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);
+ var c=e.target.querySelector('[data-count]');if(c)count(c);}});},{threshold:.12});
+document.querySelectorAll('main h1,main h2,main section,main .grid > *,main li,main form').forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%3)*90+'ms';io.observe(el);});
+function count(c){var t=parseFloat(c.dataset.count),d=parseInt(c.dataset.dec||0),s=null;
+ function f(ts){s=s||ts;var p=Math.min((ts-s)/1400,1);c.textContent=(t*(1-Math.pow(1-p,3))).toFixed(d);if(p<1)requestAnimationFrame(f);}requestAnimationFrame(f);}
+var bar=document.getElementById('bar'),h=document.querySelector('header');
+addEventListener('scroll',function(){var m=document.documentElement.scrollHeight-innerHeight;bar.style.width=(m>0?scrollY/m*100:0)+'%';h.classList.toggle('scrolled',scrollY>10);});
+})();
+</script>
+<script>
+if(!/contact/.test(location.pathname)){var a=document.createElement('a');a.href='contact.html';a.className='fab';a.textContent='💬 คุยกันเลย';document.body.appendChild(a);}
+</script>
+</body></html>
